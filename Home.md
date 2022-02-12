@@ -36,10 +36,10 @@ Welcome to the QR-Score wiki!
 [Feb-12-2022](https://github.com/CMPUT301W22T20/QR-Score/wiki/Meeting-Feb-12-2022)
 
 # Project Milestones
-## Part 1
-* [Team](https://github.com/CMPUT301W22T20/QR-Score/blob/main/doc/team.txt)
+* Part 1
+    * [Team](https://github.com/CMPUT301W22T20/QR-Score/blob/main/doc/team.txt)
 
-## Part 2
-* [CRC Cards](https://github.com/CMPUT301W22T20/QR-Score/blob/main/doc/crcCards.txt)
-* [Storyboard](https://github.com/CMPUT301W22T20/QR-Score/wiki/Storyboard-Part-2)
-* [Backlog](https://github.com/CMPUT301W22T20/QR-Score/projects/1)
+* Part 2
+    * [CRC Cards](https://github.com/CMPUT301W22T20/QR-Score/blob/main/doc/crcCards.txt)
+    * [Storyboard](https://github.com/CMPUT301W22T20/QR-Score/wiki/Storyboard-Part-2)
+    * [Backlog](https://github.com/CMPUT301W22T20/QR-Score/projects/1)
