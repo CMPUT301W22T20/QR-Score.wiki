@@ -42,4 +42,4 @@ Welcome to the QR-Score wiki!
 * Part 2
     * [CRC Cards](https://github.com/CMPUT301W22T20/QR-Score/blob/main/doc/crcCards.txt)
     * [Storyboard](https://github.com/CMPUT301W22T20/QR-Score/wiki/Storyboard-Part-2)
-    * [Backlog](https://github.com/CMPUT301W22T20/QR-Score/projects/1)
+    * [Backlog](https://github.com/CMPUT301W22T20/QR-Score/wiki/Backlog-Part-2)
