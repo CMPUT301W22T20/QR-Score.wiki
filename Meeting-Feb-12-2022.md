@@ -50,9 +50,7 @@
 ### What is the difference between an account and profile?
 - Account stores the info (name, contact, username) and the profile is UI component with all the scanned QRs, score, and rank.
 
-### If two users scan the same QR code, are there 2 separate comment sections for each user, or just 1 comment section per QR code?
-
 ## Action Items
 
 - Start to think about what tasks we want to take on
-- We will discuss tasks delegations during the weekly lab meeting next week.
+- We will discuss tasks delegations during the weekly lab meeting next week
