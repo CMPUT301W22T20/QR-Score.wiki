@@ -46,6 +46,7 @@
 ### Issue: [#17](https://github.com/CMPUT301W22T20/QR-Score/issues/17)
 - TA suggested us to use Firebase Authentication 
 	- https://firebase.google.com/docs/auth
+-If two users scan the same QR code, are there 2 separate comment sections for each user, or just 1 comment section per QR code?
 
 ### What is the difference between an account and profile?
 - Account stores the info (name, contact, username) and the profile is UI component with all the scanned QRs, score, and rank.
