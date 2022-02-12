@@ -9,9 +9,9 @@
 
 ## Takeaways
 - Start documenting our meeting
-- Discussed Backlog, Storyboard/UI, and CRC cards for Part 2 submission.
-- Decided which stories to release for the half-way checkpoint.
-	- Opted out to implement single player issues.
+- Discussed Backlog, Storyboard/UI, and CRC cards for Part 2 submission
+- Decided which stories to release for the half-way checkpoint
+	- Opted out to implement single player issues
 
 ## Talking Points
 ### Project Part 2 submission
@@ -20,7 +20,7 @@
 - Matthew: Worked on Wiki
 - Kevin: Worked on Storyboard/UI
 - William: Worked on Storyboard/UI
-- Everyone: Worked on finalizing CRC Cards together using LucidChart.
+- Everyone: Worked on finalizing CRC Cards together using LucidChart
 - Populate wiki 
 	- Added Backlog, UI/Storyboard, and CRC cards for part 2
 
@@ -54,3 +54,5 @@
 
 - Start to think about what tasks we want to take on
 - We will discuss tasks delegations during the weekly lab meeting next week
+- If two users scan the same QR code, are there 2 separate comment sections for each user, or just 1 comment section per QR code?
+
