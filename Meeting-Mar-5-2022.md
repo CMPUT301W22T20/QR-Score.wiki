@@ -1,48 +1,50 @@
-Meeting Notes
-Saturday, March 5th, 2022 (14:00)
-Attendance
-Everyone
+# Meeting Notes
 
-Takeaways
-Talking Points
-QRCode Score Class removed, adding directly into QRCode class
-Discussed pull request comments
-Kevin did UI for QRDetails Activity
+## Saturday, March 5th, 2022 (14:00)
 
-We need fragments for the bottom navigation bar
-Or
-Abstract class for the navbar and each activity using the navbar extends it
+### Attendance
 
-Decided on using fragments
-Can an account have multiple devices? Yes
-Received answer on comment section for QR codes
-Discussed QR Code UI Geolocation
+- [x] Amrit
+- [x] Kevin
+- [x] Matthew B
+- [x] Matthew L
+- [x] William
 
-Say someone scanned it, whose photo shows up?
-2 UIs, one w unified comment section, and 1 for individual user scan photos geolocation
+## Takeaways
 
-Discussed Open street maps
+## Talking Points
+### Discussed pull request comments in (https://github.com/CMPUT301W22T20/QR-Score/pull/30)
+#### QRCode Score Class removed, added CalculateQRScore() function directly into QRCode class
 
-Discussed 24 hour to reply on discord
+### Discussed navigation bar design, whether we should use fragments or an abstract class for navbar
+#### We could use fragments for the bottom navigation bar or Abstract class for the navbar and each activity using the navbar extends it
+#### Decided on using fragments
 
-Geolocation types
+### Received answer on comment section for QR codes. Global comment section.
 
-Make UI for your part
+### Discussed Geolocation type to use
+#### Using String for now
 
-Javadoc + comments at the top, in between etc.
-Test cases
+### Discussed QR Code UI Geolocation
+#### 2 UIs, one w unified comment section, and 1 for an individual QRCode scan by a specific user with photo + geolocation
+#### UI for QR code with global comments and scans of each user
+#### Separate UI for individual scans with a photo and geolocation, with 
 
-Merged conflicts
+### Discussed Open street maps
 
-48 hours to PR
+### Discussed Firestore separate section comments, users, QR codes
 
-Prepared Questions
-Do we need test cases for every class?
+### Discussed need for Javadoc + comments at the top, in between + test cases for each PR
 
-Firestore separate section comments, users, QR codes
+### Merged conflicts
 
-Each user has randomly generated unique ID
+### Discussed communication
+#### PR review time will be within 48 hours of PR
+#### Members should respond to discord messages within 24 hours on weekdays
 
-Issue: -
+## Prepared Questions
+### Do we need test cases for every class?
+### Can an account have multiple devices? 
+- Yes
 
-Action Items:
+## Action Items
