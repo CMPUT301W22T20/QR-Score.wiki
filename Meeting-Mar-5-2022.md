@@ -29,12 +29,15 @@ Geolocation types
 
 Make UI for your part
 
-Javadoc
+Javadoc + comments at the top, in between etc.
+Test cases
+
+Merged conflicts
 
 48 hours to PR
 
 Prepared Questions
-None
+Do we need test cases for every class?
 
 Issue: -
 
