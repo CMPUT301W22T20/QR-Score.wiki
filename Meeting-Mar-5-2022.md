@@ -39,6 +39,10 @@ Merged conflicts
 Prepared Questions
 Do we need test cases for every class?
 
+Firestore separate section comments, users, QR codes
+
+Each user has randomly generated unique ID
+
 Issue: -
 
 Action Items:
