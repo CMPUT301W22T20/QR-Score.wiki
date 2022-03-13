@@ -1,5 +1,5 @@
 ### Storyboard
-![Storyboard with arrows](https://github.com/CMPUT301W22T20/QR-Score/blob/main/doc/StoryboardPart3.PNG)
+![Storyboard with arrows](https://github.com/CMPUT301W22T20/QR-Score/blob/main/doc/StoryboardPart3.png)
 - Have updated Storyboard with descriptions
 - Added sections for Estimated rank (QR total, Unique QR, Score total)
 
