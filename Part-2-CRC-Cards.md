@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301W22T20/QR-Score/blob/main/doc/CRC%20Cards.png)
