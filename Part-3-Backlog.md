@@ -38,7 +38,7 @@ Issues are updated with ones that are completed Mar 13, 2022.
 * US 02.04.01
 ![image](https://user-images.githubusercontent.com/77311133/153730879-1f3475f6-3f96-41de-a88d-e2d410bb8ecc.png)
 
-* US 02.05.01
+* US 02.05.01 (**COMPLETED USER STORY**)
 ![image](https://user-images.githubusercontent.com/77311133/153730890-2fd861dc-4679-4a0a-b3f9-55cc508c1742.png)
 
 ## Player QR Codes
@@ -49,8 +49,8 @@ Issues are updated with ones that are completed Mar 13, 2022.
 ![image](https://user-images.githubusercontent.com/77311133/153730919-9eedf045-4de0-4fa8-b5a4-13bab06d0a68.png)
 
 ## Player Profile
-* US 04.01.01
-
+* US 04.01.01 (**COMPLETED USER STORY**)
+NOT SURE HOW MATTHEW TOOK SCREENSHOTS
 
 * US 04.02.01
 ![image](https://user-images.githubusercontent.com/77311133/153730966-3a01d413-7cca-4373-86a4-ce78365fe707.png)
