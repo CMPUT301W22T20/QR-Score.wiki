@@ -43,6 +43,6 @@ Welcome to the QR-Score wiki!
     * [Team](https://github.com/CMPUT301W22T20/QR-Score/blob/main/doc/team.txt)
 
 * Part 2
-    * [CRC Cards](https://github.com/CMPUT301W22T20/QR-Score/blob/main/doc/CRC%20Cards.png)
-    * [Storyboard](https://github.com/CMPUT301W22T20/QR-Score/wiki/Storyboard-Part-2)
-    * [Backlog](https://github.com/CMPUT301W22T20/QR-Score/wiki/Backlog-Part-2)
+    * [CRC Cards](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-2-CRC-Cards)
+    * [Storyboard](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-2-Storyboard)
+    * [Backlog](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-2-Backlog)
