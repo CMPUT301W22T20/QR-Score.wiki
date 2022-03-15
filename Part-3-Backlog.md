@@ -28,19 +28,23 @@ Issues are updated with ones that are completed Mar 13, 2022.
 
 ## Game QR Codes
 * US 02.01.01
-![image](https://user-images.githubusercontent.com/77311133/153730816-c1411eb3-0d59-4baf-a1d6-e3ca83fcced9.png)
+![image](https://user-images.githubusercontent.com/77311133/158315833-2982d0b7-b6ef-4ab2-b3cd-660f9a62b3d6.png)
+![image](https://user-images.githubusercontent.com/77311133/158315860-c20b9f81-e9cb-4319-9243-544e436d0550.png)
 
 * US 02.02.01
-![image](https://user-images.githubusercontent.com/77311133/153730829-bfdc688a-fda8-43b3-bc66-35ed147c6a66.png)
+![image](https://user-images.githubusercontent.com/77311133/158315924-79b0f175-8c86-4118-822a-dadbca9fb298.png)
+![image](https://user-images.githubusercontent.com/77311133/158315951-e2f8364e-8f23-4830-8f21-448d7741eddc.png)
 
 * US 02.03.01
-![image](https://user-images.githubusercontent.com/77311133/153730845-fdc81519-feeb-43a6-969a-510abc28b307.png)
+![image](https://user-images.githubusercontent.com/77311133/158316008-5deb7a7c-9722-490f-8b39-d83b88e8ecd5.png)
 
 * US 02.04.01
-![image](https://user-images.githubusercontent.com/77311133/153730879-1f3475f6-3f96-41de-a88d-e2d410bb8ecc.png)
+![image](https://user-images.githubusercontent.com/77311133/158316057-d0073be4-b317-425c-8e35-8c1a3c4a6834.png)
+![image](https://user-images.githubusercontent.com/77311133/158316101-9f42d0a6-7dc7-4707-99e8-020eea2f3543.png)
 
-* US 02.05.01 (**COMPLETED USER STORY**)
-![image](https://user-images.githubusercontent.com/77311133/153730890-2fd861dc-4679-4a0a-b3f9-55cc508c1742.png)
+* US 02.05.01
+![image](https://user-images.githubusercontent.com/77311133/158316211-4f382f2f-2ff0-4059-90f3-fec98deb174b.png)
+![image](https://user-images.githubusercontent.com/77311133/158316231-20bb1485-e6fe-43b7-aa92-e1595fda124a.png)
 
 ## Player QR Codes
 * US 03.01.01
@@ -50,15 +54,17 @@ Issues are updated with ones that are completed Mar 13, 2022.
 ![image](https://user-images.githubusercontent.com/77311133/153730919-9eedf045-4de0-4fa8-b5a4-13bab06d0a68.png)
 
 ## Player Profile
-* US 04.01.01 (**COMPLETED USER STORY**)
-NOT SURE HOW MATTHEW TOOK SCREENSHOTS
+* US 04.01.01
+![image](https://user-images.githubusercontent.com/77311133/158316364-40724d54-b9ac-42bd-bfda-0eca5bdd8b3e.png)
+![image](https://user-images.githubusercontent.com/77311133/158316392-2d0d9018-2ab7-4828-ae4b-b98fcde0fef4.png)
 
 * US 04.02.01
 ![image](https://user-images.githubusercontent.com/77311133/153730966-3a01d413-7cca-4373-86a4-ce78365fe707.png)
 
 ## Searching
 * US 05.01.01
-![image](https://user-images.githubusercontent.com/77311133/153730990-5aeea5b2-4f9a-4e6a-b696-40d852ef2588.png)
+![image](https://user-images.githubusercontent.com/77311133/158316434-82a211dd-2c71-4fb4-a267-3fecc091ea7f.png)
+![image](https://user-images.githubusercontent.com/77311133/158316460-af61f4b2-7126-40f5-8d16-638f546ffb43.png)
 
 * US 05.02.01
 ![image](https://user-images.githubusercontent.com/77311133/153730996-1d35d0fa-4ef6-4e40-bee8-a2612fb80509.png)
@@ -82,10 +88,12 @@ NOT SURE HOW MATTHEW TOOK SCREENSHOTS
 
 ## Privacy
 * US 08.01.01
-![image](https://user-images.githubusercontent.com/77311133/153731106-86e83e3a-4295-44b4-b147-d3973e0bd0b2.png)
+![image](https://user-images.githubusercontent.com/77311133/158316530-ebc87600-bccb-4f3b-936e-c774eac0d739.png)
+![image](https://user-images.githubusercontent.com/77311133/158316556-2815d79f-f579-4450-a90f-8775e31b39bb.png)
 
 * US 08.02.01
-![image](https://user-images.githubusercontent.com/77311133/153731115-6959e99a-c619-4737-b8a6-47185cbe891c.png)
+![image](https://user-images.githubusercontent.com/77311133/158316596-8479f19b-bf35-422f-ba44-c313b37590fb.png)
+![image](https://user-images.githubusercontent.com/77311133/158316622-6877e787-370d-4fa3-a311-a6f23cf3edd3.png)
 
 ## Owner
 * US 09.01.01
