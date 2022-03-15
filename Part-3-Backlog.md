@@ -1,6 +1,5 @@
 # Part 3 Backlog
-Issues are updated with ones that are completed Mar 13, 2022.
-# TODO: CHECK OFF ONES THAT ARE DONE
+Issues are updated with ones that are completed Mar 14, 2022.
 
 # Issue Records
 ## Player
