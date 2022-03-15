@@ -53,3 +53,4 @@ Welcome to the QR-Score wiki!
     * [Backlog](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-3-Backlog)
     * [Storyboard](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-3-Storyboard)
     * [Sprint Planning and Reviews](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-3-Sprint-Planning)
+    * [Updated CRC](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-3-Updated-CRC-Cards)
