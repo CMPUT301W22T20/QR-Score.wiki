@@ -48,6 +48,7 @@ Welcome to the QR-Score wiki!
     * [Backlog](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-2-Backlog)
 
 * Part 3
+    * [Addressing feedback](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-3-Addressing-Feedback-from-TA)
     * [UML](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-3-UML)
     * [Backlog](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-3-Backlog)
     * [Storyboard](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-3-Storyboard)
