@@ -20,7 +20,7 @@
 - Story with QRDataList to integrate with account
 ### Kevin
 - Account with lists of QR Codes, Score, Rank instead of QR codes
-## Braun
+### Braun
 - Fixed scores, started test cases for those user stories
 ### Matthew
 ### William
