@@ -25,10 +25,6 @@
 ### William
 - Scanning QR Code to see game status and login.
 
-## Actionable items
-- Create test cases for previous User Stories. 
-- Kevin will fix firestore and get it up to date.
-
 ## Action Items for next week
 - Meet up again for final touches on the weekend (saturday)
 - Meet up monday/tuesday to practice demoing.
