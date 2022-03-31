@@ -38,6 +38,7 @@ Welcome to the QR-Score wiki!
 - [Mar-5-2022](https://github.com/CMPUT301W22T20/QR-Score/wiki/Meeting-Mar-5-2022)
 - [Mar-9-2022](https://github.com/CMPUT301W22T20/QR-Score/wiki/TA-Meeting-Mar-9-2022)
 - [Mar-20-2022](https://github.com/CMPUT301W22T20/QR-Score/wiki/Meeting-Mar-20-2022)
+- [Mar-31-2022](https://github.com/CMPUT301W22T20/QR-Score/wiki/Meeting-Mar-31-2022)
 
 # Project Milestones
 * Part 1
