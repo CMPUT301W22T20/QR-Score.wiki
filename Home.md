@@ -1,4 +1,4 @@
-Welcome to the QR-Score wiki!
+# Welcome to the QR-Score wiki!
 
 [Project Problem Description [eClass]](https://eclass.srv.ualberta.ca/mod/page/view.php?id=5825439)
 
@@ -56,3 +56,13 @@ Welcome to the QR-Score wiki!
     * [Storyboard](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-3-Storyboard)
     * [Sprint Planning and Reviews](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-3-Sprint-Planning)
     * [Updated CRC](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-3-Updated-CRC-Cards)
+
+* Part 4
+    * Addressing feedback — Part 3 submission consistent with rubric.
+    * [Source Code](https://github.com/CMPUT301W22T20/QR-Score/tree/main/app/src/main/java/com/example/qrscore)
+    * [UML](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-4-UML)
+    * [Backlog](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-4-Backlog)
+    * [Storyboard](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-4-Storyboard)
+    * [Sprint Planning and Reviews](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-4-Sprint-Planning)
+    * [Updated CRC](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-4-Updated-CRC-Cards)
+    * [Demo]()
