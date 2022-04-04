@@ -64,5 +64,4 @@
     * [Backlog](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-4-Backlog)
     * [Storyboard](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-4-Storyboard)
     * [Sprint Planning and Reviews](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-4-Sprint-Planning)
-    * [Updated CRC](https://github.com/CMPUT301W22T20/QR-Score/wiki/Part-4-Updated-CRC-Cards)
     * [Demo]()
