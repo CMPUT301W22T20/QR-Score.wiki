@@ -5,66 +5,75 @@ Issues are updated with ones that are completed Apr 4, 2022.
 # Issue Records
 ## Player
 * US 01.01.01
-![image](https://user-images.githubusercontent.com/77311133/158315453-8bd4bd6a-bba6-41fc-aeb6-9c7f14a6cc2f.png)
+![image](https://user-images.githubusercontent.com/77311133/161632513-d1839641-0d37-48e6-8690-9c9e818b1fd7.png)
+![image](https://user-images.githubusercontent.com/77311133/161632559-b1acef77-9eb1-4ea3-ac45-2d457b37a4c5.png)
 
 * US 01.02.01
-![image](https://user-images.githubusercontent.com/77311133/158315370-5aced9a4-7c8a-457d-b512-239797f654fd.png)
-![image](https://user-images.githubusercontent.com/77311133/158315411-b75c7a9e-fd42-4ba4-8aa5-bfb004773acd.png)
+![image](https://user-images.githubusercontent.com/77311133/161632837-35404fb3-25d2-40a6-a1e8-8827981eb3df.png)
+![image](https://user-images.githubusercontent.com/77311133/161632873-c3416c35-51dd-4a6a-9a68-199162a73bef.png)
 
 * US 01.03.01
-![image](https://user-images.githubusercontent.com/77311133/158315518-4733f0eb-da92-48a8-87d5-874170cdff4d.png)
+![image](https://user-images.githubusercontent.com/77311133/161632928-3e06358f-7446-4ef8-a392-efeabaef5105.png)
 
 * US 01.04.01
-![image](https://user-images.githubusercontent.com/77311133/158315572-7508dfbf-88df-4979-8459-a82144390eb6.png)
+![image](https://user-images.githubusercontent.com/77311133/161632989-40296ddc-1c63-447e-8559-82234ba1721a.png)
+![image](https://user-images.githubusercontent.com/77311133/161633037-eb1823e2-2c21-4019-a52b-f013b726bb86.png)
 
 * US 01.05.01
-![image](https://user-images.githubusercontent.com/77311133/158315622-36655d67-396e-48ef-8d4f-e8ad40414f7c.png)
+![image](https://user-images.githubusercontent.com/77311133/161633090-65a883ba-1c61-4d89-a0d5-16c99ac6b57e.png)
+![image](https://user-images.githubusercontent.com/77311133/161633110-97416d86-7e78-4e4c-8977-c2eac2d0cbc7.png)
 
 * US 01.06.01
-![image](https://user-images.githubusercontent.com/77311133/158315674-39fba2dc-73d4-490e-b700-90c67e123f52.png)
+![image](https://user-images.githubusercontent.com/77311133/161633142-088a78a4-ee79-40d5-8f35-2b2bc23fe0da.png)
+![image](https://user-images.githubusercontent.com/77311133/161633168-93408e36-e282-4116-8938-65c7d3c17f7f.png)
 
 * US 01.07.01
-![image](https://user-images.githubusercontent.com/77311133/158315730-8fc2caab-32c7-469a-9607-f9383b3e3056.png)
+![image](https://user-images.githubusercontent.com/77311133/161633206-ca76e83d-8fcf-48a4-842d-835d1781751f.png)
+![image](https://user-images.githubusercontent.com/77311133/161633235-21eeef9e-ae78-4f78-97bd-7720c56e28e4.png)
 
 ## Game QR Codes
 * US 02.01.01
-![image](https://user-images.githubusercontent.com/77311133/158315833-2982d0b7-b6ef-4ab2-b3cd-660f9a62b3d6.png)
-![image](https://user-images.githubusercontent.com/77311133/158315860-c20b9f81-e9cb-4319-9243-544e436d0550.png)
+![image](https://user-images.githubusercontent.com/77311133/161633291-f101a8e9-2177-409c-b35e-9a1fac695cbd.png)
+![image](https://user-images.githubusercontent.com/77311133/161633352-5f390582-b6ba-4681-b1b8-594625180af5.png)
 
 * US 02.02.01
-![image](https://user-images.githubusercontent.com/77311133/158315924-79b0f175-8c86-4118-822a-dadbca9fb298.png)
-![image](https://user-images.githubusercontent.com/77311133/158315951-e2f8364e-8f23-4830-8f21-448d7741eddc.png)
+![image](https://user-images.githubusercontent.com/77311133/161633615-00c79e51-aa71-439b-881d-caec6a147f08.png)
+![image](https://user-images.githubusercontent.com/77311133/161633644-d90e2b68-d6e4-4695-9c4f-7378b3192201.png)
 
 * US 02.03.01
-![image](https://user-images.githubusercontent.com/77311133/158316008-5deb7a7c-9722-490f-8b39-d83b88e8ecd5.png)
+![image](https://user-images.githubusercontent.com/77311133/161633706-6b6eec09-7ffd-498e-84ec-f43ad71ff767.png)
+![image](https://user-images.githubusercontent.com/77311133/161633732-755f4215-2fe1-46af-8e32-f64ab92f7466.png)
 
 * US 02.04.01
-![image](https://user-images.githubusercontent.com/77311133/158316057-d0073be4-b317-425c-8e35-8c1a3c4a6834.png)
-![image](https://user-images.githubusercontent.com/77311133/158316101-9f42d0a6-7dc7-4707-99e8-020eea2f3543.png)
+![image](https://user-images.githubusercontent.com/77311133/161633788-c3f66295-ab21-4805-9139-0eb324d78cc9.png)
+![image](https://user-images.githubusercontent.com/77311133/161633830-14da7295-da39-4222-9247-6a3248db9204.png)
 
 * US 02.05.01
-![image](https://user-images.githubusercontent.com/77311133/158316211-4f382f2f-2ff0-4059-90f3-fec98deb174b.png)
-![image](https://user-images.githubusercontent.com/77311133/158316231-20bb1485-e6fe-43b7-aa92-e1595fda124a.png)
+![image](https://user-images.githubusercontent.com/77311133/161633907-ee7c6204-e47c-4ed7-8f84-70e529e87ac7.png)
+![image](https://user-images.githubusercontent.com/77311133/161633935-209b9d50-3530-4400-8112-ed9fc3ccc823.png)
 
 ## Player QR Codes
 * US 03.01.01
-![image](https://user-images.githubusercontent.com/77311133/153730904-0822af91-a15f-4f32-81b4-47e81428cecf.png)
+![image](https://user-images.githubusercontent.com/77311133/161633989-c755b56e-556f-4f35-87cb-8349d8fac050.png)
+![image](https://user-images.githubusercontent.com/77311133/161634019-3c7ad3d6-d36f-4bde-8810-a7fa80fcabf9.png)
 
 * US 03.02.01
-![image](https://user-images.githubusercontent.com/77311133/153730919-9eedf045-4de0-4fa8-b5a4-13bab06d0a68.png)
+![image](https://user-images.githubusercontent.com/77311133/161634080-dab3170e-0616-4c42-b5c9-094820af483c.png)
+![image](https://user-images.githubusercontent.com/77311133/161634111-c1bbf975-43f4-4d2c-ae2c-39478b0e1a7a.png)
 
 ## Player Profile
 * US 04.01.01
-![image](https://user-images.githubusercontent.com/77311133/158316364-40724d54-b9ac-42bd-bfda-0eca5bdd8b3e.png)
-![image](https://user-images.githubusercontent.com/77311133/158316392-2d0d9018-2ab7-4828-ae4b-b98fcde0fef4.png)
+![image](https://user-images.githubusercontent.com/77311133/161634166-caf4e073-5d67-47b4-91f5-4c63e023e93d.png)
+![image](https://user-images.githubusercontent.com/77311133/161634200-b58007cb-70b9-4016-afb1-db4eb661c283.png)
 
 * US 04.02.01
-![image](https://user-images.githubusercontent.com/77311133/153730966-3a01d413-7cca-4373-86a4-ce78365fe707.png)
+![image](https://user-images.githubusercontent.com/77311133/161634249-8769f2e1-0114-449b-92ef-2ffafc521878.png)
+![image](https://user-images.githubusercontent.com/77311133/161634276-7cf5164d-437c-4477-b57f-968ebe69986d.png)
 
 ## Searching
 * US 05.01.01
-![image](https://user-images.githubusercontent.com/77311133/158316434-82a211dd-2c71-4fb4-a267-3fecc091ea7f.png)
-![image](https://user-images.githubusercontent.com/77311133/158316460-af61f4b2-7126-40f5-8d16-638f546ffb43.png)
+![image](https://user-images.githubusercontent.com/77311133/161634359-73591e2a-01da-4ea5-b45e-09722170f59f.png)
+![image](https://user-images.githubusercontent.com/77311133/161634325-e1f2a4d9-ba94-422b-accb-c836d92ee0ab.png)
 
 * US 05.02.01
 ![image](https://user-images.githubusercontent.com/77311133/153730996-1d35d0fa-4ef6-4e40-bee8-a2612fb80509.png)
